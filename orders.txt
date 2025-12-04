@@ -1,0 +1,12 @@
+
+New Order:
+Restaurant: 1
+Burger x 5 = 600
+Total Bill = 600
+------------------------
+
+New Order:
+Restaurant: 1
+Pizza x 2 = 500
+Total Bill = 500
+------------------------
